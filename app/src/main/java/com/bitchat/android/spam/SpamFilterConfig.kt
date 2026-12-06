@@ -40,7 +40,7 @@ data class SpamFilterConfig(
         capacity = 30.0,
         refillPerSecond = 30.0 / 600.0
     ),
-    val syncedHistoryAgeMs: Long = 60 * 60 * 1000L,
+    val syncedHistoryAgeMs: Long = Long.MAX_VALUE,
     /** Least recently active senders beyond this are forgotten. */
     val maxTrackedSenders: Int = 1_000,
     /** Verdicts remembered by message ID so multi-transport duplicates are judged once. */
