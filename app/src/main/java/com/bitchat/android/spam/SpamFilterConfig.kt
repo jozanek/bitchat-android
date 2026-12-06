@@ -29,7 +29,7 @@ data class SpamFilterConfig(
      * so a shorter window would charge all older history at one instant and hide most of it.
      * Geohash messages keep a 1-hour window ([GEOHASH_MAX_BACKDATE_MS]).
      */
-    val maxBackdateMs: Long = 60 * 60 * 1000L,
+    val maxBackdateMs: Long = 6 * 60 * 60 * 1000L,
     /** Least recently active senders beyond this are forgotten. */
     val maxTrackedSenders: Int = 1_000,
     /** Verdicts remembered by message ID so multi-transport duplicates are judged once. */
